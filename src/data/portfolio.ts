@@ -21,7 +21,7 @@ export const profile = {
   email: 'sabareeshchandaka18@gmail.com',
   links: {
     // Resume lists "linkedin.com/in/Sabareesh Chandaka/". Replace with your exact profile URL if different.
-    linkedin: 'https://www.linkedin.com/in/sabareesh-chandaka',
+    linkedin: 'https://www.linkedin.com/in/sabareeshchandaka',
     github: 'https://github.com/sabareeshchandaka',
     leetcode: 'https://leetcode.com/u/sabareesh_chandaka',
   },
